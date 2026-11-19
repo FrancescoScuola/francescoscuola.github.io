@@ -15,6 +15,9 @@ finale e una sfida facoltativa per chi finisce prima.
 | 3 | [Volantino del torneo di calcetto](Esercizio3_Volantino_ImmaginiForme.pdf) | Bordo pagina, WordArt, immagine con testo a capo, forme e fumetti | [pallone.png](immagini/pallone.png) |
 | 4 | [Il giornalino di classe](Esercizio4_Giornalino_Layout.pdf) | Intestazione e piè di pagina, numero di pagina, colonne, interruzioni di sezione e di colonna, capolettera, bordi e sfondo di paragrafo | [parco.png](immagini/parco.png), [robot.png](immagini/robot.png) |
 | 5 | [Ricerca sul Sistema Solare](Esercizio5_Ricerca_Stili.pdf) | Stili Titolo 1/Titolo 2 e loro modifica, didascalie, note a piè di pagina, stili tabella, riquadro di spostamento, sommario (sfida) | [sistema_solare.png](immagini/sistema_solare.png) |
+| 6 | [Il menù del bar](Esercizio6_Menu_Tabulazioni.pdf) | Simboli, rientro della prima riga, tabulazioni con puntini guida, rientro sporgente, righello | — |
+| 7 | [Il sondaggio di classe](Esercizio7_Sondaggio_SmartArt_Grafici.pdf) | SmartArt, tabella con stile, grafico a colonne, etichette dati, collegamento ipertestuale | — |
+| 8 | [Correggi e consegna](Esercizio8_Correzione_Revisione.pdf) | Lingua e correttore ortografico, Trova e sostituisci, conteggio parole, anteprima di stampa, salvataggio in PDF | — |
 
 ## Immagini
 
