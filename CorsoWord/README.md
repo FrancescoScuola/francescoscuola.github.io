@@ -19,6 +19,12 @@ finale e una sfida facoltativa per chi finisce prima.
 | 7 | [Il sondaggio di classe](Esercizio7_Sondaggio_SmartArt_Grafici.pdf) | SmartArt, tabella con stile, grafico a colonne, etichette dati, collegamento ipertestuale | — |
 | 8 | [Correggi e consegna](Esercizio8_Correzione_Revisione.pdf) | Lingua e correttore ortografico, Trova e sostituisci, conteggio parole, anteprima di stampa, salvataggio in PDF | — |
 
+## Verifica di prova (Word online)
+
+Esercitazione in preparazione alla verifica sugli esercizi 1–5, da svolgere con **Word online** (Word per il web):
+**[Gita al Lago Maggiore](VerificaProva_WordOnline.pdf)**: risultato da rifare in prima pagina, richieste con punteggio (totale 10)
+e una tabella che spiega dove si trovano i comandi in Word online. Immagine necessaria: [lago.png](immagini/lago.png).
+
 ## Immagini
 
 Tutte le immagini usate negli esercizi, in un unico file da scaricare:
@@ -30,6 +36,7 @@ Oppure singolarmente:
 - [parco.png](immagini/parco.png) — esercizio 4
 - [robot.png](immagini/robot.png) — esercizio 4
 - [sistema_solare.png](immagini/sistema_solare.png) — esercizio 5
+- [lago.png](immagini/lago.png) — verifica di prova
 
 ## Consegna
 
